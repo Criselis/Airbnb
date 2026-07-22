@@ -1,0 +1,25 @@
+# Configuración del Proyecto - Airbnb Clone UI
+
+project:
+  name: "airbnb-clone-frontend"
+  version: "0.1.0"
+  description: "Prototipo de validación de interfaz basado en Airbnb"
+
+tech_stack:
+  framework: "Next.js 16"
+  routing: "App Router"
+  language: "TypeScript"
+  styles: "Tailwind CSS"
+  state_management: "React Hooks (useState, useEffect)"
+
+development_rules:
+  mobile_first_viewport: "375px"
+  desktop_breakpoint: "768px"
+  max_component_lines: 80
+  allow_ui_libraries: false
+  strict_routing: "next/link"
+
+directories:
+  routes: "/app"
+  components: "/components"
+  types: "/types"
